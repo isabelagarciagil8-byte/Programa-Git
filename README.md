@@ -1,0 +1,1 @@
+Mi primer proyecto utilizando Git y GitHub. Esta práctica permite conocer el control de versiones local y remoto.
